@@ -1,0 +1,2470 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE MudletPackage>
+<MudletPackage version="1.001">
+  <ScriptPackage>
+    <ScriptGroup isActive="yes" isFolder="yes">
+        
+      <name>Combat msgs brief</name>
+      <script/>
+        
+      <packageName/>
+      
+      <eventHandlerList>
+</eventHandlerList>
+      <Script isActive="yes" isFolder="no">
+          
+        <name>Combat msgs</name>
+        <script>function cmsg(who, what, victim, ...)
+  if ... then affs = {...} end
+  cecho(f"\n&lt;green&gt;{who:title()}&lt;reset&gt;: &lt;green&gt;{what:title()}&lt;reset&gt;")
+  if victim then cecho(f" -\&gt; &lt;red&gt;{victim:title()}") end
+  if affs then
+    raiseEvent("combat msg afflictions", affs)
+  end
+end</script>
+          
+        <packageName/>
+        
+        <eventHandlerList>
+</eventHandlerList>
+        
+      </Script>
+      
+    </ScriptGroup>
+    
+  </ScriptPackage>
+  <AliasPackage>
+</AliasPackage>
+  <TimerPackage>
+</TimerPackage>
+  <TriggerPackage>
+    <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+        
+      <name>Every Attack Project</name>
+      <script/>
+        
+      <triggerType>0</triggerType>
+        
+      <conditonLineDelta>0</conditonLineDelta>
+        
+      <mStayOpen>0</mStayOpen>
+        
+      <mCommand/>
+        
+      <packageName/>
+        
+      <path>Every Attack Project\Alchemist</path>
+        
+      <mFgColor>#ff0000</mFgColor>
+        
+      <mBgColor>#ffff00</mBgColor>
+        
+      <mSoundFile/>
+        
+      <colorTriggerFgColor>#000000</colorTriggerFgColor>
+        
+      <colorTriggerBgColor>#000000</colorTriggerBgColor>
+      <regexCodeList>
+</regexCodeList>
+      <regexCodePropertyList>
+</regexCodePropertyList>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Alchemist</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Alchemist</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Apostate</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Apostate</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Bard</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Bard</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Blademaster</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Blademaster</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Depthswalker</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Depthswalker</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Dragon</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Dragon</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Rend</name>
+          <script>raiseEvent("attack from", matches[2], "rend", true)</script>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Dragon</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+            
+            <string>^Lunging forward with long, flashing claws extended, (\S+) tears into you ruthlessly\.</string>
+            
+            <string>^(\S+) lunges forward with long, flashing claws extended, tearing down to the bones</string>
+          </regexCodeList>
+          <regexCodePropertyList>
+            
+            <integer>1</integer>
+            
+            <integer>1</integer>
+          </regexCodePropertyList>
+          
+        </Trigger>
+        <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Gut</name>
+          <script>raiseEvent("attack from", matches[2], "gut", true)</script>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Dragon</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+            
+            <string>^(\S+) rips into you with \S+ massive, deadly claws\.$</string>
+          </regexCodeList>
+          <regexCodePropertyList>
+            
+            <integer>1</integer>
+          </regexCodePropertyList>
+          
+        </Trigger>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Druid</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Druid</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Generic</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Generic</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Infernal</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Infernal</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Jester</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Jester</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Magi</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Magi\Emanations</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Emanations</name>
+          <script/>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Magi\Emanations</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+</regexCodeList>
+          <regexCodePropertyList>
+</regexCodePropertyList>
+          <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Emanate Air</name>
+            <script>deleteLine()
+cmsg("You", "Emanation Air", matches[2])</script>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>0</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Magi\Emanations</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+              
+              <string>^You sweep .+ over your head and a great wind rises, picking up (\S+) and dashing them violently about before casting them back to the ground\.$</string>
+            </regexCodeList>
+            <regexCodePropertyList>
+              
+              <integer>1</integer>
+            </regexCodePropertyList>
+            
+          </Trigger>
+          <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Emanate Earth</name>
+            <script>deleteLine()
+cecho("You", "Emanation Earth", matches[2])</script>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>0</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Magi\Emanations</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+              
+              <string>^The might of elemental Earth thrumming within your bones, you point an elemental staff at (\S+) and an intangible wave of power strikes forth to smite \S+\.$</string>
+            </regexCodeList>
+            <regexCodePropertyList>
+              
+              <integer>1</integer>
+            </regexCodePropertyList>
+            
+          </Trigger>
+          <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Emanate Water</name>
+            <script>deleteLine()
+cmsg("you", "emanation Water", matches[2])</script>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>0</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Magi\Emanations</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+              
+              <string>^The might of elemental Water surging through your body, you make the slightest flick with .+, and the hand of Sllshya descends as a freezing deluge to smash (\S+)\.$</string>
+            </regexCodeList>
+            <regexCodePropertyList>
+              
+              <integer>1</integer>
+            </regexCodePropertyList>
+            
+          </Trigger>
+          <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Emanate Fire</name>
+            <script>deleteLine()
+cmsg("you", "Emanation Fire", matches[2])</script>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>0</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Magi\Emanations</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+              
+              <string>^The might of elemental Fire filling you like a scorching river, you lift .+ to point at (\S+) and unleash a stream of searing flame\.$</string>
+            </regexCodeList>
+            <regexCodePropertyList>
+              
+              <integer>1</integer>
+            </regexCodePropertyList>
+            
+          </Trigger>
+          
+        </TriggerGroup>
+        <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Higher Order spells</name>
+          <script/>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Magi\Higher Order spells</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+</regexCodeList>
+          <regexCodePropertyList>
+</regexCodePropertyList>
+          <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Shalestorm start</name>
+            <script>deleteLine()
+cmsg("You", "Shalestorm (start)", matches[2])</script>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>0</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Magi\Higher Order spells</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+              
+              <string>^You call upon the might of Elemental Earth to grind down (\S+), and with a terrible roar boulders begin to materialise from the air to hammer at \S+\.$</string>
+            </regexCodeList>
+            <regexCodePropertyList>
+              
+              <integer>1</integer>
+            </regexCodePropertyList>
+            
+          </Trigger>
+          <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Shalestorm hit</name>
+            <script/>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>0</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Magi\Higher Order spells</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+              
+              <string>^Huge boulders hammer at (\S+) as they materialise from the very air\.$</string>
+            </regexCodeList>
+            <regexCodePropertyList>
+              
+              <integer>1</integer>
+            </regexCodePropertyList>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Shalestorm limb</name>
+              <script>deleteLine()
+cmsg("Shalestorm", f"broken {matches[2]}", matches[3])
+</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Higher Order spells</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^One of the boulders smashes into the (.+) of (\S+) with a sickening crack\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            
+          </Trigger>
+          
+        </TriggerGroup>
+        <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Resonance Afflictions</name>
+          <script/>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Magi\Resonance Afflictions\Air</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+</regexCodeList>
+          <regexCodePropertyList>
+</regexCodePropertyList>
+          <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Air</name>
+            <script/>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>0</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Magi\Resonance Afflictions\Air</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+</regexCodeList>
+            <regexCodePropertyList>
+</regexCodePropertyList>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Asthma</name>
+              <script>deleteLine()
+cmsg("Air", "asthma", matches[2])</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Resonance Afflictions\Air</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^(\S+) clutches at \S+ throat as \S+ gasps for breath\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Sensitivity</name>
+              <script>deleteLine()
+cmsg("Air", "sensitivity", matches[2])</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Resonance Afflictions\Air</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^A vicious wind rises, lashing and flaying at the body of (\S+) to leave \S+ sensitive and raw\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Healthleech</name>
+              <script>deleteLine()
+cmsg("Air", "healthleech", matches[2])</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Resonance Afflictions\Air</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^A dreadful pallor overcomes the features of (\S+)\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            
+          </TriggerGroup>
+          <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Earth</name>
+            <script/>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>0</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Magi\Resonance Afflictions\Earth</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+</regexCodeList>
+            <regexCodePropertyList>
+</regexCodePropertyList>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Limb break</name>
+              <script>deleteLine()
+cmsg("earth", f"broken{matches[2]:gsub(' ', '')}", matches[3])</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Resonance Afflictions\Earth</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^A loud crack emanates from the (.+) of (\S+)\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Paralysis</name>
+              <script>deleteLine()
+cmsg("earth", "paralysis", matches[2])</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Resonance Afflictions\Earth</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^You bleed off residual power from your connection with the Elemental Plane of Earth, directing it in an unfocussed blast of arcane might at (\S+)\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Crackedribs</name>
+              <script>deleteLine()
+cmsg("Earth", "crackedribs", matches[2])</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Resonance Afflictions\Earth</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^The might of Elemental Earth coursing through you, you smite (\S+) with the full force of your directed will\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            
+          </TriggerGroup>
+          <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Fire</name>
+            <script/>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>0</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Magi\Resonance Afflictions\Fire</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+</regexCodeList>
+            <regexCodePropertyList>
+</regexCodePropertyList>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Ablaze</name>
+              <script>deleteLine()
+cmsg("Fire", "Scalded \&gt; Burning", matches[2]) </script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Resonance Afflictions\Fire</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^You will that (\S+) should burn, and so \S+ does\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Blistered</name>
+              <script>deleteLine()
+cmsg("fire", "Blistered", matches[2])</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Resonance Afflictions\Fire</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^The incandescent might of Elemental Fire filling you, you command (\S+) to burn from within\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Fire3 Burning</name>
+              <script>deleteLine()
+cmsg("Fire", "Burning", matches[2])</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Resonance Afflictions\Fire</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^The incandescent might of Elemental Fire filling you, you command the suffering (\S+) to burn from within\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            
+          </TriggerGroup>
+          <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Water</name>
+            <script/>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>0</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Magi\Resonance Afflictions\Water</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+</regexCodeList>
+            <regexCodePropertyList>
+</regexCodePropertyList>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Frostbite</name>
+              <script>deleteLine()
+cmsg("water", "frostbite", matches[2])</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Resonance Afflictions\Water</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^As you begin to tap your connection with the Elemental Plane of Water, you summon up a freezing wave to deluge (\S+)\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Stuttering</name>
+              <script>deleteLine()
+cmsg("water", "stuttering", matches[2])</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Resonance Afflictions\Water</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^You summon up a flurry of icicles to slash at (\S+) in a shower of freezing daggers\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Anorexia</name>
+              <script>deleteLine()
+cmsg("water", "anorexia", matches[2])</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Resonance Afflictions\Water</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^The might of Elemental Water suffusing you, you tear at the vital fluids which sustain the body of (\S+) with your will alone\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            
+          </TriggerGroup>
+          
+        </TriggerGroup>
+        <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Staffcasts</name>
+          <script/>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Magi\Staffcasts</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+</regexCodeList>
+          <regexCodePropertyList>
+</regexCodePropertyList>
+          <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Lightning</name>
+            <script>deleteLine()
+cmsg("You", "Staffcast Lightning", matches[2])</script>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>1</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Magi\Staffcasts</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+              
+              <string>^You point .+ at (\S+), and cause a bolt of lightning to cascade out and roar screaming into \S+\.$</string>
+            </regexCodeList>
+            <regexCodePropertyList>
+              
+              <integer>1</integer>
+            </regexCodePropertyList>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Shock</name>
+              <script>deleteLine()
+cmsg("Staffcast Lightning", "Stupidity", matches[2])</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Staffcasts</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^As the lightning bolt courses through (\S+), a strangely blank expression descends over \S+ features\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            
+          </Trigger>
+          <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Freeze</name>
+            <script>deleteLine()
+cmsg("You", "Staffcast Horripilation", matches[2])</script>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>1</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Magi\Staffcasts</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+              
+              <string>^You point .+ at (\S+) and \S+ screams in pain as \S+ skin begins to freeze and crack\.$</string>
+            </regexCodeList>
+            <regexCodePropertyList>
+              
+              <integer>1</integer>
+            </regexCodePropertyList>
+            <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+                
+              <name>Glacial</name>
+              <script>deleteLine()
+cmsg("You", "Glacial", matches[2])</script>
+                
+              <triggerType>0</triggerType>
+                
+              <conditonLineDelta>0</conditonLineDelta>
+                
+              <mStayOpen>0</mStayOpen>
+                
+              <mCommand/>
+                
+              <packageName/>
+                
+              <path>Every Attack Project\Magi\Staffcasts</path>
+                
+              <mFgColor>#ff0000</mFgColor>
+                
+              <mBgColor>#ffff00</mBgColor>
+                
+              <mSoundFile/>
+                
+              <colorTriggerFgColor>#000000</colorTriggerFgColor>
+                
+              <colorTriggerBgColor>#000000</colorTriggerBgColor>
+              <regexCodeList>
+                
+                <string>^Even as the wave of cold dissipates, you retain control over the fluid and send it spinning through the air to bind (\S+) in a watery web\.$</string>
+              </regexCodeList>
+              <regexCodePropertyList>
+                
+                <integer>1</integer>
+              </regexCodePropertyList>
+              
+            </Trigger>
+            
+          </Trigger>
+          
+        </TriggerGroup>
+        <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Firelash</name>
+          <script>deleteLine()
+cmsg("You", "Firelash", matches[2])</script>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Magi</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+            
+            <string>^You form a lash of fire, and send it to scorch the flesh of (\S+)\.$</string>
+          </regexCodeList>
+          <regexCodePropertyList>
+            
+            <integer>1</integer>
+          </regexCodePropertyList>
+          
+        </Trigger>
+        <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>True Transfix</name>
+          <script>deleteLine()
+cmsg("You", "transfix", matches[2])</script>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Magi</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+            
+            <string>^With blinding speed, you weave fire and air together in a hypnotic pattern that transfixes (\S+)\.$</string>
+          </regexCodeList>
+          <regexCodePropertyList>
+            
+            <integer>1</integer>
+          </regexCodePropertyList>
+          
+        </Trigger>
+        <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Unblind Transfix</name>
+          <script>deleteLine()
+cmsg("You", "Transfix (Unblind)", matches[2])</script>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Magi</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+            
+            <string>^You weave fire and air together to transfix (\S+), but succeed only in curing </string>
+          </regexCodeList>
+          <regexCodePropertyList>
+            
+            <integer>1</integer>
+          </regexCodePropertyList>
+          
+        </Trigger>
+        <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Magma</name>
+          <script>deleteLine()
+cmsg("You", "Magma", matches[2])</script>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Magi</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+            
+            <string>^You weave fire and earth and bubbling magma boils into existence to wash over (\S+) in a skin-melting tide\.$</string>
+          </regexCodeList>
+          <regexCodePropertyList>
+            
+            <integer>1</integer>
+          </regexCodePropertyList>
+          
+        </Trigger>
+        <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Dehydrate</name>
+          <script>deleteLine()
+cmsg("You", "dehydrate", matches[2])</script>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Magi</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+            
+            <string>^Weaving the elements of fire and water, you attempt to rip the excess water from the body of (\S+)\.$</string>
+          </regexCodeList>
+          <regexCodePropertyList>
+            
+            <integer>1</integer>
+          </regexCodePropertyList>
+          
+        </Trigger>
+        <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Bombard</name>
+          <script>deleteLine()
+cmsg("You", "bombard", matches[2])</script>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Magi</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+            
+            <string>^You tap the Elemental Plane of Earth, summoning up a flurry of rocks to bombard (\S+)\.$</string>
+          </regexCodeList>
+          <regexCodePropertyList>
+            
+            <integer>1</integer>
+          </regexCodePropertyList>
+          
+        </Trigger>
+        <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Fulminate</name>
+          <script>deleteLine()
+cmsg("You", "fulminate", matches[2])</script>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Magi</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+            
+            <string>^You click your fingers and lightning strikes from the air to smite (\S+)\.$</string>
+          </regexCodeList>
+          <regexCodePropertyList>
+            
+            <integer>1</integer>
+          </regexCodePropertyList>
+          
+        </Trigger>
+        <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Mudslide</name>
+          <script>deleteLine()
+cmsg("You", "Mudslide", matches[2])</script>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Magi</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+            
+            <string>^You weave earth and water and a torrent of thick mud thunders forth to roll over (\S+), knocking \S+ sprawling\.$</string>
+          </regexCodeList>
+          <regexCodePropertyList>
+            
+            <integer>1</integer>
+          </regexCodePropertyList>
+          
+        </Trigger>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Monk</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Monk\Shikudo</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Shikudo</name>
+          <script/>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>0</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Monk\Shikudo</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+</regexCodeList>
+          <regexCodePropertyList>
+</regexCodePropertyList>
+          <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Ruku slickness</name>
+            <script>deleteLine()
+cmsg("Shikudo", "Ruku torso", matches[2], "slickness")</script>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>0</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Monk\Shikudo</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+              
+              <string>^(\S+) staggers as the staff cracks across \S+ ribs, sweat breaking out upon \S+ forehead\.$</string>
+            </regexCodeList>
+            <regexCodePropertyList>
+              
+              <integer>1</integer>
+            </regexCodePropertyList>
+            
+          </Trigger>
+          <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Livestrike</name>
+            <script>deleteLine()
+cmsg("Shikudo", "Livestrike", matches[2], "asthma")</script>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>0</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Monk\Shikudo</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+              
+              <string>^The breath of (\S+) leaves \S+ in an explosive gasp as the end of the staff smashes home\.$</string>
+            </regexCodeList>
+            <regexCodePropertyList>
+              
+              <integer>1</integer>
+            </regexCodePropertyList>
+            
+          </Trigger>
+          
+        </TriggerGroup>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Occultist</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Occultist</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Paladin</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Paladin</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Pariah</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Pariah</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Priest</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Priest</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Psion</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Psion</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Runewarden</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Runewarden</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Sentinel</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Sentinel</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Serpent</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Serpent</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+            
+          <name>Doublestab</name>
+          <script>deleteLine()
+cmsg(matches[2], "Doublestab", "you")</script>
+            
+          <triggerType>0</triggerType>
+            
+          <conditonLineDelta>0</conditonLineDelta>
+            
+          <mStayOpen>4</mStayOpen>
+            
+          <mCommand/>
+            
+          <packageName/>
+            
+          <path>Every Attack Project\Serpent</path>
+            
+          <mFgColor>#ff0000</mFgColor>
+            
+          <mBgColor>#ffff00</mBgColor>
+            
+          <mSoundFile/>
+            
+          <colorTriggerFgColor>#000000</colorTriggerFgColor>
+            
+          <colorTriggerBgColor>#000000</colorTriggerBgColor>
+          <regexCodeList>
+            
+            <string>^(\S+) quickly pricks you with \S+ dirk\.$</string>
+          </regexCodeList>
+          <regexCodePropertyList>
+            
+            <integer>1</integer>
+          </regexCodePropertyList>
+          <Trigger isActive="yes" isFolder="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+              
+            <name>Doublestab pt2</name>
+            <script>deleteLine()</script>
+              
+            <triggerType>0</triggerType>
+              
+            <conditonLineDelta>0</conditonLineDelta>
+              
+            <mStayOpen>0</mStayOpen>
+              
+            <mCommand/>
+              
+            <packageName/>
+              
+            <path>Every Attack Project\Serpent</path>
+              
+            <mFgColor>#ff0000</mFgColor>
+              
+            <mBgColor>#ffff00</mBgColor>
+              
+            <mSoundFile/>
+              
+            <colorTriggerFgColor>#000000</colorTriggerFgColor>
+              
+            <colorTriggerBgColor>#000000</colorTriggerBgColor>
+            <regexCodeList>
+              
+              <string>^Striking like a snake, \S+ follows the first attack with another\.$</string>
+            </regexCodeList>
+            <regexCodePropertyList>
+              
+              <integer>1</integer>
+            </regexCodePropertyList>
+            
+          </Trigger>
+          
+        </Trigger>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Shaman</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Shaman</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Sylvan</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Sylvan</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      <TriggerGroup isActive="yes" isFolder="yes" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isColorTrigger="" isColorTriggerFg="" isColorTriggerBg="">
+          
+        <name>Unnamable</name>
+        <script/>
+          
+        <triggerType>0</triggerType>
+          
+        <conditonLineDelta>0</conditonLineDelta>
+          
+        <mStayOpen>0</mStayOpen>
+          
+        <mCommand/>
+          
+        <packageName/>
+          
+        <path>Every Attack Project\Unnamable</path>
+          
+        <mFgColor>#ff0000</mFgColor>
+          
+        <mBgColor>#ffff00</mBgColor>
+          
+        <mSoundFile/>
+          
+        <colorTriggerFgColor>#000000</colorTriggerFgColor>
+          
+        <colorTriggerBgColor>#000000</colorTriggerBgColor>
+        <regexCodeList>
+</regexCodeList>
+        <regexCodePropertyList>
+</regexCodePropertyList>
+        
+      </TriggerGroup>
+      
+    </TriggerGroup>
+    
+  </TriggerPackage>
+  <KeyPackage>
+</KeyPackage>
+</MudletPackage>

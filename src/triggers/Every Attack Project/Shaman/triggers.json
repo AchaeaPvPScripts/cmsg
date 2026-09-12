@@ -1,1 +1,12 @@
-null
+[
+    {
+        "name":"Curse",
+        "patterns":[
+            {
+                "type":"regex",
+                "pattern":"^(\\S+) points an imperious finger at (\\S+)\\.$"
+            }
+        ],
+        "script":"cmsg(matches[2], \"Curse\", matches[3])"
+    }
+]
